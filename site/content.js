@@ -3,14 +3,14 @@
 // All names, organizations, projects, and credentials below are fictional.
 // Folder and project order follows these arrays. Keep IDs unique for deep links.
 window.PORTFOLIO = {
-  name: 'alex',
-  desktopTitle: "alex's work",
+  name: 'robn',
+  desktopTitle: "robn's work",
   location: 'Juniper Bay',
   timezone: 'Etc/UTC',
   timezoneLabel: 'UTC',
 
   about: [
-    'Hi, I’m Alex Vale, a fictional frontend developer based in Juniper Bay.',
+    'Hi, I’m robn, a fictional frontend developer based in Juniper Bay.',
     '',
     'I make small tools for exploring data, maps, and the occasional odd idea. I like interfaces that invite you to move things around and see what happens.',
     '',
@@ -30,7 +30,7 @@ window.PORTFOLIO = {
   ],
 
   resume: {
-    name: 'Alex Vale',
+    name: 'robn',
     filename: 'Resume.pdf',
     file: './Resume.pdf',
     location: 'Juniper Bay',

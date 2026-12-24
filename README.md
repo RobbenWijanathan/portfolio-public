@@ -1,6 +1,6 @@
 # Desktop Portfolio
 
-A static portfolio with draggable windows and icons, project folders, a command terminal, a resume viewer, and customizable wallpapers. The demo belongs to Alex Vale, a fictional frontend developer. Desert Radio is the default palette.
+A static portfolio with draggable windows and icons, project folders, a command terminal, a resume viewer, and customizable wallpapers. The demo belongs to robn, a fictional frontend developer. Desert Radio is the default palette.
 
 ![Desktop preview in Desert Radio with the sample bio and project folders](docs/desktop.jpg)
 

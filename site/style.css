@@ -237,7 +237,7 @@ input[type=checkbox] { accent-color:var(--accent); width:16px; height:16px; curs
   .has-music-player .wallpaper-caption { right:4%; top:42%; }
 }
 .resume-document { padding:25px; font-size:13px; line-height:1.7; }
-.resume-document h3 { font:900 30px/1 var(--display); margin:0 0 10px; letter-spacing:-1px; text-transform:uppercase; }
+.resume-document h3 { font:900 30px/1 var(--display); margin:0 0 10px; letter-spacing:-1px; }
 .resume-document p { margin:4px 0; }
 .resume-document header>p { color:var(--muted); }
 .resume-contacts { display:flex; flex-wrap:wrap; gap:9px 18px; margin-top:15px; }
