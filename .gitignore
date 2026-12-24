@@ -1,0 +1,43 @@
+# Build output and dependencies
+/dist/
+/dist-build-*/
+/node_modules/
+
+# User-supplied music and covers
+/site/music/
+
+# Local settings and hosting state
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc
+*.local
+.aws/
+.codex/
+.vscode/
+.idea/
+.vercel/
+.netlify/
+.sites-runtime/
+.wrangler/
+
+# Keys, credentials, and local private material
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secrets*.json
+/private/
+
+# Temporary files and caches
+/tmp/
+/.qa/
+*.log
+*.tmp
+*.tar.gz
+__pycache__/
+.cache/
+.DS_Store
+Thumbs.db
